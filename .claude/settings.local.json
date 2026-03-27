@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:console.groq.com)",
+      "Bash(npm install:*)",
+      "WebFetch(domain:www.assemblyai.com)",
+      "Bash(npm run:*)",
+      "WebSearch"
+    ]
+  }
+}
